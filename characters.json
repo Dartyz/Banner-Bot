@@ -1,0 +1,478 @@
+{
+ "GokuZ": {
+  "name": "Son Goku [DBZ]",
+  "quote": "\"Hey! It's me, Goku!"
+ },
+ "Madara": {
+  "name": "Madara Uchiha",
+  "quote": "\"Wake up to reality! Nothing ever goes as planned in this accursed world\""
+ },
+ "Kaido": {
+  "name": "Kaido",
+  "quote": "\"People often say \"If it's one-on-one, Kaidou will win.\" On land, sea, and air... among all living things, he is a pirate who is known as the \"Strongest Creature\"!!!\""
+ },
+ "Itachi": {
+  "name": "Itachi Uchiha",
+  "quote": "\"You are weak. And you are weak because you don't have enough hate.\"",
+  "info": "https://trello.com/c/1wNFgXqk/243-itachi-uchiha"
+ },
+ "Pucci": {
+  "name": "Enrico Pucci",
+  "quote": "\"In the name of God, I will smite you!\""
+ },
+ "JotaroP4": {
+  "name": "Jotaro Kujo [Part 4]",
+  "quote": "\"Human beings are creatures that can't be wrong even if they live by destroying them. Among them, your ability is more kind than anything in this world... But, when life is over, it cannot be returned. No stand can undo it... \""
+ },
+ "Jiren": {
+  "name": "Jiren",
+  "quote": "\"Strength is everything. All is possible with power and power alone.\""
+ },
+ "GokuBlack": {
+  "name": "Goku Black",
+  "quote": "\"None who trumpet justice so brazenly are ever truly righteous themselves.\"",
+  "info": "https://trello.com/c/EcFnkrjL/121-goku-black"
+ },
+ "GokuSuper": {
+  "name": "Son Goku [DBS]",
+  "quote": "\"This is a Saiyan with the power of a Super Saiyan God as a Super Saiyan.\""
+ },
+ "VegetaZ": {
+  "name": "Vegeta [DBZ]",
+  "quote": "\"You may have invaded my mind, and my body, but there's one thing a Saiyan always keeps...HIS PRIDE!!\""
+ },
+ "IchigoDangai": {
+  "name": "Ichigo Kurosaki [Dangai]",
+  "quote": "\"This technique allows me to become Getsuga itself. But using it, will cost all my powers as a Shinigami. That's what it means... to be final.\""
+ },
+ "Akaza": {
+  "name": "Akaza",
+  "quote": "\"I only despise the weak. I only spit on weaklings. Yes. Weaklings make me sick. It is the law of nature that they be weeded out.\""
+ },
+ "Aizen": {
+  "name": "Sōsuke Aizen",
+  "quote": "Being added to the game was part of his plan."
+ },
+ "Aokiji": {
+  "name": "Kuzan [Aokiji]",
+  "quote": "\"The thing called \"justice\" changes its shape... Depending on where you stand.\""
+ },
+ "TaoPaiPai": {
+  "name": "Mercenary Tao",
+  "quote": "\"Pleased to kill you.\""
+ },
+ "LuffyPTS": {
+  "name": "Luffy [PTS]",
+  "quote": "\"I will be the King of Pirates!\""
+ },
+ "Ulquiorra": {
+  "name": "Ulquiorra Cifer",
+  "quote": "\"If this eye cannot see a thing, then it does not exist. That is the assumption under which I have always fought. What is this \"heart?\"",
+  "info": "https://trello.com/c/bflqm0ss/228-ulquiorra-cifer"
+ },
+ "NarutoPTS": {
+  "name": "Naruto Uzumaki",
+  "quote": "\"Dattebayo!\""
+ },
+ "Broly": {
+  "name": "Broly",
+  "quote": "\"GRRR... GRRRAAAAGHH!!\""
+ },
+ "Yhwach": {
+  "name": "Yhwach",
+  "quote": "\"If you cannot understand it, then allow me to explain; nobody can take anything away from me. If you were unaware, then it is time for you to learn - everything in this world exists to be taken by me!\""
+ },
+ "MomoAyase": {
+  "name": "Momo Ayase",
+  "quote": "Gyaru",
+  "info": "https://trello.com/c/ktIKmN1a/210-momo-ayase"
+ },
+ "Kira": {
+  "name": "Yoshikage Kira",
+  "quote": "\"For me, it's not really about winning or losing. I want a peaceful life. It's just that it's in my nature to kill.\"",
+  "info": "https://trello.com/c/RhPmGYK3/235-yoshikage-kira"
+ },
+ "Esdeath": {
+  "name": "Esdeath",
+  "quote": "\"I don’t understand the feelings of the weak. The law of the world is survival of the fittest. It’s how the weak are weeded out. It just means those people that died were too weak. It’s only natural for the weak to perish.\"",
+  "info": "https://trello.com/c/u6a6hrel/331-esdeath"
+ },
+ "Hisoka": {
+  "name": "Hisoka Morow",
+  "quote": "\"A true magician never runs out of tricks\"",
+  "info": "https://trello.com/c/tMeUDoa7/274-hisoka-morow"
+ },
+ "Rukia": {
+  "name": "Rukia Kuchiki",
+  "quote": "\"If you can say that your heart is unchanging, then that is strength.\""
+ },
+ "Ippo": {
+  "name": "Ippo",
+  "quote": "“Until I understand what true strength is, I'm the Challenger! So I'll always stand up!”"
+ },
+ "Shinra": {
+  "name": "Shinra Kusakabe",
+  "quote": "'Right now, I’m lightheaded in reality, and in my mind, so misguided or not, I can be a hero, too.\""
+ },
+ "Escanor": {
+  "name": "Escanor",
+  "quote": "\"My attacks cannot reach you? And who decided that? My Sun was swallowed by your Darkness? And who decided that? The only one who can make those decisions is me.\""
+ },
+ "LuffyOnigashima": {
+  "name": "Luffy [Onigashima]",
+  "quote": "\"I'll make a world where my friends can eat as much food as they want!\""
+ },
+ "Obito": {
+  "name": "Obito Uchiha",
+  "quote": "\"There is no such thing as peace in this world—that is reality.\""
+ },
+ "Miwa": {
+  "name": "Kasumi Miwa",
+  "quote": "\"Hello, useless Miwa here!\""
+ },
+ "Tanjiro": {
+  "name": "Tanjiro Kamado",
+  "quote": "\"I'll follow you to the ends of Hell, and my blade will be the last thing you see!\""
+ },
+ "Akainu": {
+  "name": "Sakazuki [Akainu]",
+  "quote": "\"People don't deserve to live if they can't live justly!\"",
+  "info": "https://trello.com/c/YgbfTm8g/132-sakazuki-akainu"
+ },
+ "Whitebeard": {
+  "name": "Edward Newgate [Whitebeard]",
+  "quote": "\"The One Piece Is Real!\"",
+  "info": "https://trello.com/c/uAsI8K65/336-edward-newgate-whitebeard"
+ },
+ "Doflamingo": {
+  "name": "Donquixote Doflamingo",
+  "quote": "\"Pirates are evil? The marines are righteous? These terms have changed through history.\""
+ },
+ "VegetaSuper": {
+  "name": "Vegeta [DBS]",
+  "quote": "\"I gave my word, from one Saiyan to another and I have to keep it! I'll shatter through my limits! In my own way! On my own terms! \""
+ },
+ "SungJinWoo": {
+  "name": "Sung Jin Woo",
+  "quote": "\"The owner of that throne is long gone, stop guarding an empty seat... how about protecting me, the man standing before you? Arise.\""
+ },
+ "Reiner": {
+  "name": "Reiner Braun",
+  "quote": "\"I’m Sick And Tired Of Walls.\""
+ },
+ "Killua": {
+  "name": "Killua Zoldyck",
+  "quote": "“If I ignore a friend and have the ability to help, wouldn't I be betraying him?”"
+ },
+ "DavidMartinez": {
+  "name": "David Martinez",
+  "quote": "\"Sorry, wish we could go to the moon together.\""
+ },
+ "Gon": {
+  "name": "Gon Freecss",
+  "quote": "\"I don't care if this is the end, so I'll use everything.\""
+ },
+ "ZoroPTS": {
+  "name": "Roronoa Zoro [PTS]",
+  "quote": "\"Scars on the back are a swordsman’s shame.\""
+ },
+ "IchigoTYBW": {
+  "name": "Kurosaki Ichigo [TYBW]",
+  "quote": "\"I’ve told you. I came here to stop you and protect everything.\""
+ },
+ "SanjiPTS": {
+  "name": "Vinsmoke Sanji [PTS]",
+  "quote": "\"God created food, but the devil created the spices\""
+ },
+ "Ichigo": {
+  "name": "Ichigo Kurosaki",
+  "quote": "\"Ichigo.. Do you know how i hate the rain?\""
+ },
+ "Jotaro": {
+  "name": "Jotaro Kujo",
+  "quote": "\"Yare Yare Daze...\""
+ },
+ "Dio": {
+  "name": "Dio Brando",
+  "quote": "\"Oh, so you're approaching me? Instead of running away, you're coming to me?\""
+ },
+ "Netero": {
+  "name": "Isaac Netero",
+  "quote": "\"You understand nothing... of humanity's infinite potential for evolution!\""
+ },
+ "Alucard": {
+  "name": "Alucard",
+  "quote": "\"My name's Alucard. I'm an agent who takes out the trash for the secret service \"Hellsing\". A hit man, for the likes of you.\""
+ },
+ "Tojima": {
+  "name": "Tanzaburo Tojima",
+  "quote": "\"It's not pretend, not to me! I am dead serious!\""
+ },
+ "GokuAndVegeta": {
+  "name": "Goku & Vegeta",
+  "quote": "\"We Saiyans have no limits!\""
+ },
+ "GojoManga": {
+  "name": "Satoru Gojo [Shinjuku]",
+  "quote": "\"Nah i'd win.\""
+ },
+ "GojoSeason2": {
+  "name": "Satoru Gojo [Teen]",
+  "quote": "\"Throughout Heaven and Earth, I Alone Am The Honored One.\"",
+  "info": "https://trello.com/c/hiHugU9O/411-satoru-gojo-young"
+ },
+ "Hakari": {
+  "name": "Kinji Hakari",
+  "quote": "If you're unsure who is going to win, always bet on hakari.",
+  "info": "https://trello.com/c/P1wrEASh/347-kinji-hakari"
+ },
+ "Itadori": {
+  "name": "Itadori Yuuji",
+  "quote": "\"I don't know how i'll feel when i'm dead. But i don't want to regret the way i lived!\""
+ },
+ "ItadoriShibuya": {
+  "name": "Itadori Yuji [Shibuya]",
+  "quote": "Moveset by @Lascai"
+ },
+ "ItadoriShinjuku": {
+  "name": "Itadori Yuji [Shinjuku]",
+  "quote": "“I’m just a cog, and cogs have a function. My function is getting rid of curses, and if you’re necessary for that, I won’t give up until you agree.\""
+ },
+ "Kashimo": {
+  "name": "Hajime Kashimo",
+  "quote": "\"Turn up the volume!! Because this is a funeral for the living!!\"",
+  "info": "https://trello.com/c/w0VX932P/139-hajime-kashimo"
+ },
+ "Megumi": {
+  "name": "Megumi Fushiguro",
+  "quote": "With this treasure i summon..."
+ },
+ "Sukuna": {
+  "name": "Ryomen Sukuna",
+  "quote": "The King of Curses."
+ },
+ "Toji": {
+  "name": "Toji Fushiguro",
+  "quote": "\"The blessed like you still lost to me, a monkey that even can't use jujutsu\""
+ },
+ "Kurourushi": {
+  "name": "Kurourushi",
+  "quote": "\"I LIKE THE TASTE OF IRON!\""
+ },
+ "Gojo": {
+  "name": "Satoru Gojo",
+  "quote": "\"It'll be fine. After all... you're weak.\""
+ },
+ "Rengoku": {
+  "name": "Kyojuro Rengoku",
+  "quote": "\"Set your heart ablaze, go beyond your limits!\""
+ },
+ "Sanemi": {
+  "name": "Sanemi Shinazugawa",
+  "quote": "\"I know how unfair the world is. . . because good people. . . die one after another.\"",
+  "info": "https://trello.com/c/Z8vfpf9v/130-sanemi-shinazugawa"
+ },
+ "Tokito": {
+  "name": "Muichiro Tokito",
+  "quote": "\"Even if i lose my memories, my body will remember that anger that will not leave me until i die.\"",
+  "info": "https://trello.com/c/Xzvp6Ih0/129-muichiro-tokito"
+ },
+ "GyroZeppeli": {
+  "name": "Gyro Zeppeli",
+  "quote": "\"Nyo-ho ho ho~\""
+ },
+ "Kokushibo": {
+  "name": "Kokushibo",
+  "quote": "\"You opened a path... to reach further heights... and you abandoned it... Very weak.\""
+ },
+ "MonsterGarou": {
+  "name": "Garou [Monster]",
+  "quote": "\"What the world needs isn't biased justice! It is Absolute, Unbiased Evil.\""
+ },
+ "Saitama": {
+  "name": "Saitama",
+  "quote": "\"I'm just a guy who's a hero for fun.\""
+ },
+ "Garou": {
+  "name": "Garou",
+  "quote": "\"Watch carefully. Witness the moment the monster is victorious!\"",
+  "info": "https://trello.com/c/v0AkfHMC/122-garou"
+ },
+ "Isagi": {
+  "name": "Isagi Yoichi",
+  "quote": "\"Orewa, strika da!\""
+ },
+ "Guts": {
+  "name": "Guts",
+  "quote": "GRIFFITHHHH"
+ },
+ "Trunks": {
+  "name": "Future Trunks [DBZ]",
+  "quote": "\"The smiling faces of everyone in the world are depending on me!\""
+ },
+ "SasukePTS": {
+  "name": "Sasuke Uchiha",
+  "quote": "“What I have is not a dream, because I will make it a reality. I'm going to restore my clan, and kill a certain someone.” made by @Arezo"
+ },
+ "Kars": {
+  "name": "Kars",
+  "quote": "\"Fools! Do you not wish to conquer the sun?! Do you not wish to rule over all? Do you not wish to be afraid of nothing?!\" MOVESET BY @sandesthestar"
+ },
+ "UroTakako": {
+  "name": "Takako Uro",
+  "quote": "\"Are you... one of the fujiwara?!\"",
+  "info": "https://trello.com/c/jxKbngNd/374-takako-uro"
+ },
+ "RyuIshigori": {
+  "name": "Ryu Ishigori",
+  "quote": "\"This is... my dessert!\"",
+  "info": "https://trello.com/c/NsxwwHmu/373-ryu-ishigori"
+ },
+ "Yuta": {
+  "name": "Yuta Okkotsu",
+  "quote": "\"This.. is pure love.\""
+ },
+ "GotenAndTrunks": {
+  "name": "Goten & Trunks",
+  "quote": "\"I beat my dads! The mighty Gotenks is the greatest in the universe! Aw yeah!\""
+ },
+ "Baki": {
+  "name": "Baki Hanma",
+  "quote": "\"This is the path I chose, win or lose. This is the only move I can make right now. After 17 years of doing nothing, this is what I must do with my life.\""
+ },
+ "BazzB": {
+  "name": "Bazz-B",
+  "quote": "\"It's a pity you don't have your Bankai right now, really. I would've liked to show you how I can annihilate your Bankai's ice with a single finger.\"",
+  "info": "https://trello.com/c/roMfEx29/391-bazz-b"
+ },
+ "Yoruichi": {
+  "name": "Yoruichi Shihōin",
+  "quote": "\"People discover their true, inner powers when they want to protect something. Their own lives, status, honor, loved ones, a principle... a fierce desire to protect is the key.\"",
+  "info": "https://trello.com/c/Ebu8h35y/392-yoruichi-shih%C5%8Din"
+ },
+ "Uryu": {
+  "name": "Uryū Ishida",
+  "quote": "\"You want an attack full of \"killing intent\"? Then come get me. My bow is full of it.\""
+ },
+ "JohnnyJoestar": {
+  "name": "Johnny Joestar",
+  "quote": "\"It has, truly, been a roundabout path...\""
+ },
+ "FunnyValentine": {
+  "name": "Funny Valentine",
+  "quote": "\"My heart and actions are utterly unclouded... They are all those of 'Justice'.\" \"It has, truly, been a roundabout path...\""
+ },
+ "Piccolo": {
+  "name": "Piccolo [Super Hero]",
+  "quote": "\"I'm neither Kami nor Piccolo. I am simply a Namekian who has forgotten his own name.\"",
+  "info": "https://trello.com/c/XQLPTtiG/414-piccolo-super-hero"
+ },
+ "DiegoBrando": {
+  "name": "Diego Brando [AU]",
+  "quote": "\"This world's Johnny Joestar is my greatest test. And I will overcome that test and kill him without fail.\""
+ },
+ "RinTohsaka": {
+  "name": "Rin Tohsaka",
+  "quote": "\"Baka!\""
+ },
+ "Artoria": {
+  "name": "Artoria Pendragon [Saber]",
+  "quote": "First girl to get added in the game",
+  "info": "https://trello.com/c/SDux3vF1/146-artoria-pendragon-saber"
+ },
+ "Arima": {
+  "name": "Kishou Arima",
+  "quote": "\"Sometimes good people make bad choices, it doesn't mean they are bad people. It means they are human.\""
+ },
+ "Kaneki": {
+  "name": "Kaneki",
+  "quote": "\"It's better to be hurt than to hurt others. Nice people can be happy with just that.\""
+ },
+ "CidKageno": {
+  "name": "Cid Kagenou",
+  "quote": "\"Once you decide where you're standing is the peak, you stop moving.\""
+ },
+ "Garp": {
+  "name": "Monkey D. Garp",
+  "quote": "Hero of the Navy"
+ },
+ "Shanks": {
+  "name": "Shanks",
+  "quote": "\"Does the new era scare you so much?!\""
+ },
+ "Yoriichi": {
+  "name": "Yoriichi Tsugikuni",
+  "quote": "\"Those who master their path always end up in the same place.\""
+ },
+ "Dragonborn": {
+  "name": "Dragonborn",
+  "quote": "Dooplis character"
+ },
+ "Denji": {
+  "name": "Denji",
+  "quote": "\"Maybe I became a Devil Hunter for a really shallow reason... but I'm willing to die to keep living like this.\"",
+  "info": "https://trello.com/c/4ennLsXP/313-denji"
+ },
+ "TsunaFuture": {
+  "name": "Tsuna [Future]",
+  "quote": "\"I don't need... this kind of power! If you want me to inherit such mistakes... Then, I... I WILL WIPE OUT THE VONGOLA!\""
+ },
+ "Tsuna": {
+  "name": "Tsuna [Shinu ki dan]",
+  "quote": "\"My pride is my comrades, my friends!\""
+ },
+ "Xanxus": {
+  "name": "Xanxus",
+  "quote": "\"I am the one whose name contains the double X title! I am Xanxus!\"",
+  "info": "https://trello.com/c/KsYaObiA/144-xanxus"
+ },
+ "Killy": {
+  "name": "Killy",
+  "quote": "guy from blame"
+ },
+ "QinShiHuang": {
+  "name": "Qin Shi Huang",
+  "quote": "\"He never doubts himself... is steady as a rock... and self-reliant... and he always leads his people. That is a king.\"",
+  "info": "https://trello.com/c/CkoOP4Nx/337-qin-shi-huang"
+ },
+ "Gilgamesh2": {
+  "name": "Gilgamesh",
+  "quote": "\"There are two kinds of arrogance. One where you are unequal to the task and one where your dreams are too big. The former is commonplace stupidity… but the latter is a rare species that is difficult to find.\""
+ },
+ "SasakiKojiro": {
+  "name": "Sasaki Kojiro",
+  "quote": "\"For ages, men waged their lives upon those forged hunks of iron. To all those before me that formed the history of the blade... Thank you.\" made by @Arezo"
+ },
+ "Chulainn": {
+  "name": "Chulainn [Lancer]",
+  "quote": "\"I shall grieve, and I shall weep. But I shall never regret.\""
+ },
+ "Buddha": {
+  "name": "Buddha",
+  "quote": "\"If the Gods won't save humanity... I will.\""
+ },
+ "Julian": {
+  "name": "Julian",
+  "quote": "\"As human beings, it's only natural to help a person in need.\""
+ },
+ "Touka": {
+  "name": "Touka Kirishima",
+  "quote": "\"Kaneki... Kaneki, I'll see you later, okay?\""
+ },
+ "Amon": {
+  "name": "Koutarou Amon",
+  "quote": "\"What is right... what is wrong... you can't easily tell the difference. That's why you must keep thinking, whether what you are doing is right or not. That act itself, alone, can be called right.\""
+ },
+ "JasonYamori": {
+  "name": "Yakumo Oomori\n[Jason]",
+  "quote": "\"All losses in this world are due to a lack of ability. If you want to curse something, curse your own weakness.\""
+ },
+ "Gohan": {
+  "name": "Son Gohan [Super Hero]",
+  "quote": "\"In order to protect those important to me, I need to get more and more powerful.\""
+ },
+ "Frieren": {
+  "name": "Frieren",
+  "quote": "\"Magic is a world of visual imagination\""
+ }
+}
