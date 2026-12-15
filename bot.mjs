@@ -13,8 +13,34 @@ const CHARACTERS_FILE = new URL("./characters.json", import.meta.url);
 
 const MYTHICAL_RATE = "0.9%";
 const LEGENDARY_RATE = "4%";
-const MYTHICAL_COLOR = 0xff3b4e;
-const LEGENDARY_COLORS = [0xffa629, 0xb45cff];
+const DEFAULT_MYTHICAL_COLOR = 0xffd700;
+const LEGENDARY_COLOR = 0xe63946;
+const MYTHICAL_COLORS = {
+	Garou: 0x90a4ae,
+	GokuBlack: 0xff7ac6,
+	GojoSeason2: 0x74b9ff,
+	Hakari: 0x00c27a,
+	Kashimo: 0xfff04d,
+	QinShiHuang: 0xc8a951,
+	Artoria: 0x2f5bff,
+	Whitebeard: 0xe8eef5,
+	Akainu: 0xff8000,
+	Xanxus: 0xffc83d,
+	Tokito: 0x9db4ff,
+	Sanemi: 0xc5f277,
+	MomoAyase: 0xffc299,
+	Ulquiorra: 0x1de9b6,
+	Kira: 0x6a4cff,
+	Itachi: 0x546e9e,
+	Hisoka: 0xe040fb,
+	Denji: 0xffb27a,
+	Esdeath: 0xa5f3ff,
+	RyuIshigori: 0x9c6b4e,
+	UroTakako: 0x26a69a,
+	Yoruichi: 0xb583f0,
+	BazzB: 0xe67e22,
+	Piccolo: 0x6bbf3a,
+};
 
 function fail(message) {
 	console.error(`::error::${message}`);
@@ -76,14 +102,14 @@ function buildPayload(banner, characters) {
 	const mythical = entryOf(banner.Mythical);
 	const embeds = [
 		{
-			color: MYTHICAL_COLOR,
+			color: MYTHICAL_COLORS[banner.Mythical] ?? DEFAULT_MYTHICAL_COLOR,
 			title: `⭐ ${mythical.name}`,
 			description: describe(`**Mythical** [${MYTHICAL_RATE}] · **[Featured]**`, mythical),
 		},
-		...banner.Legendary.slice(0, 2).map((key, index) => {
+		...banner.Legendary.slice(0, 2).map((key) => {
 			const legendary = entryOf(key);
 			return {
-				color: LEGENDARY_COLORS[index],
+				color: LEGENDARY_COLOR,
 				title: legendary.name,
 				description: describe(`**Legendary** [${LEGENDARY_RATE}]`, legendary),
 			};
