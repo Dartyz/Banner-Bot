@@ -119,7 +119,7 @@ function buildPayload(banner, characters) {
 	embeds[embeds.length - 1].timestamp = new Date().toISOString();
 
 	return {
-		content: `<@&${ROLE_ID}> 🔔 **NEW BANNER!**${resetLine}`,
+		content: `🔔 **NEW BANNER!**${resetLine} ||<@&${ROLE_ID}>||`,
 		allowed_mentions: { roles: [ROLE_ID] },
 		embeds,
 	};
